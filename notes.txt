@@ -1,0 +1,2 @@
+Text file-TextLoader("filename")
+pdf-PyPDFLoader("filename")

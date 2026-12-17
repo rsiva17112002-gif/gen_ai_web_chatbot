@@ -1,0 +1,47 @@
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines and computer systems capable of performing tasks that normally require human intelligence.
+
+These tasks include learning, reasoning, problem-solving, understanding natural language, recognizing images, and making decisions.
+
+AI systems analyze data, identify patterns, and use those patterns to perform specific tasks.
+
+Real-world examples:
+- ChatGPT answering questions.
+- Google Maps suggesting the fastest route.
+- Netflix recommending movies.
+- Banks detecting fraudulent transactions.
+- Face recognition in smartphones.
+- Virtual assistants understanding voice commands.
+2. Types of Artificial Intelligence
+AI can be broadly classified into three categories.
+1. Narrow AI (ANI)
+Narrow AI is designed to perform a specific task. It cannot independently perform every intellectual task like a human.
+
+Examples:
+- Voice assistants.
+- Recommendation systems.
+- Facial recognition.
+- Spam email detection.
+2. General AI (AGI)
+Artificial General Intelligence refers to a hypothetical AI system that could understand, learn, and perform a wide variety of intellectual tasks at a human-like level.
+
+It has not yet been achieved.
+3. Super AI (ASI)
+Artificial Super Intelligence refers to a hypothetical AI system that would surpass human intelligence across virtually all cognitive tasks.
+
+It remains theoretical.
+3. How does AI work?
+AI generally involves the following steps:
+1. Data collection: Collect information from different sources.
+2. Data preprocessing: Clean and prepare the collected data.
+3. Model training: Train an algorithm using the prepared data.
+4. Pattern recognition: Identify relationships and patterns.
+5. Prediction: Generate predictions or decisions based on learned patterns.
+6. Evaluation: Measure the model's performance.
+4. Major branches of AI
+Branch	Description	Example
+Machine Learning	Learning patterns from data	Fraud detection
+Deep Learning	Learning complex patterns using neural networks	Image recognition
+NLP	Understanding human language	Chatbots
+Computer Vision	Understanding images and videos	Face detection
+Generative AI	Generating new content	ChatGPT
+Robotics	Intelligent machines performing physical tasks	Industrial robots
